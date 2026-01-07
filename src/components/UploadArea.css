@@ -1,0 +1,111 @@
+.upload-area {
+  background: linear-gradient(135deg, var(--primary-blue-dark) 0%, var(--secondary-purple) 100%);
+  border: 2px dashed rgba(255, 255, 255, 0.3);
+  border-radius: var(--radius-xl);
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+}
+
+.upload-area::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0);
+  transition: background var(--transition-normal);
+}
+
+.upload-area:hover::before {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.upload-area:hover {
+  border-width: 3px;
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(53, 122, 189, 0.3);
+}
+
+.upload-area--dragging {
+  border-style: solid;
+  border-color: rgba(255, 255, 255, 0.6);
+  background: linear-gradient(135deg, #2d5f8f 0%, #7d6bb8 100%);
+  transform: scale(1.02);
+}
+
+.upload-area--processing {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.upload-area__input {
+  display: none;
+}
+
+.upload-area__content {
+  text-align: center;
+  color: white;
+  z-index: 1;
+  position: relative;
+  padding: 24px;
+}
+
+.upload-area__icon {
+  margin-bottom: 16px;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.upload-area__title {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: white;
+}
+
+.upload-area__subtitle {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 12px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.upload-area__link {
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.upload-area__hint {
+  font-size: 12px;
+  opacity: 0.8;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+  .upload-area {
+    min-height: 200px;
+  }
+  
+  .upload-area__icon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 12px;
+  }
+  
+  .upload-area__title {
+    font-size: 16px;
+  }
+  
+  .upload-area__subtitle,
+  .upload-area__hint {
+    font-size: 12px;
+  }
+}

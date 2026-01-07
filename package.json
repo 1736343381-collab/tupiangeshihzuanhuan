@@ -1,0 +1,21 @@
+{
+  "name": "image-converter",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "图片格式转换工具 - 轻量级、易用的在线图片格式转换工具",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.8"
+  }
+}

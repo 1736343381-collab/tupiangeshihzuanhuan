@@ -1,0 +1,138 @@
+.preview-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: 24px;
+  transition: all var(--transition-normal);
+}
+
+.preview-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.preview-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.preview-card__title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.preview-card__badge {
+  padding: 4px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.preview-card__badge--success {
+  background: #E8F5E9;
+  color: #388E3C;
+}
+
+.preview-card__badge--processing {
+  background: #E3F2FD;
+  color: #1976D2;
+}
+
+.preview-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.preview-item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.preview-item__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.preview-item__label {
+  padding: 4px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.preview-item__label--original {
+  background: #E3F2FD;
+  color: #1976D2;
+}
+
+.preview-item__label--converted {
+  background: #E8F5E9;
+  color: #388E3C;
+}
+
+.preview-item__format {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  font-weight: 500;
+  font-family: 'SF Mono', Monaco, monospace;
+}
+
+.preview-item__image {
+  background: var(--bg-primary);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+}
+
+.preview-item__image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.preview-item__info {
+  display: flex;
+  gap: 16px;
+  font-size: 14px;
+  color: var(--text-secondary);
+  font-family: 'SF Mono', Monaco, monospace;
+}
+
+.preview-item__ratio {
+  color: var(--success);
+  font-weight: 500;
+}
+
+.preview-card__error {
+  padding: 16px;
+  background: #FFEBEE;
+  border-radius: var(--radius-md);
+  color: var(--error);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.preview-card__error-icon {
+  font-size: 20px;
+}
+
+@media (max-width: 768px) {
+  .preview-card {
+    padding: 16px;
+  }
+  
+  .preview-item__image {
+    min-height: 150px;
+  }
+}

@@ -1,0 +1,95 @@
+/* 全局样式重置 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* 主色调 */
+  --primary-blue: #4A90E2;
+  --primary-blue-dark: #357ABD;
+  --primary-blue-light: #5BA3F5;
+  
+  /* 辅助色 */
+  --secondary-green: #52C9A2;
+  --secondary-orange: #FF8C42;
+  --secondary-purple: #9B7EDE;
+  --secondary-pink: #FF6B9D;
+  
+  /* 文本色 */
+  --text-primary: #2C3E50;
+  --text-secondary: #5A6C7D;
+  --text-tertiary: #95A5A6;
+  --text-placeholder: #BDC3C7;
+  
+  /* 背景色 */
+  --bg-primary: #F8F9FA;
+  --bg-card: #FFFFFF;
+  --bg-hover: #F0F2F5;
+  --bg-input-focus: #F0F7FF;
+  --border-color: #E1E8ED;
+  
+  /* 功能色 */
+  --success: #52C9A2;
+  --warning: #FFC107;
+  --error: #E74C3C;
+  --info: #4A90E2;
+  
+  /* 阴影 */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 4px 12px rgba(0, 0, 0, 0.12);
+  --shadow-xl: 0 8px 24px rgba(74, 144, 226, 0.2);
+  
+  /* 圆角 */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  
+  /* 过渡动画 */
+  --transition: cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: 200ms var(--transition);
+  --transition-normal: 300ms var(--transition);
+  --transition-slow: 500ms var(--transition);
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', 'Inter', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text-primary);
+  background-color: var(--bg-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-tertiary);
+}
+
+/* 选择文本样式 */
+::selection {
+  background-color: rgba(74, 144, 226, 0.2);
+  color: var(--text-primary);
+}
